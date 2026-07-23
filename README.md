@@ -12,7 +12,7 @@ I'm an **Electronics & Computer Engineering** student/engineer passionate about 
 - 🌱 Always learning new tools across both **hardware** and **web/mobile** development
 - 💬 Ask me about Embedded Systems, C/C++, Python, or Web Development
 - 📫 Reach me at: **YOUR_EMAIL**
-- 🌐 Portfolio: **YOUR_WEBSITE**
+- 🌐 Portfolio: pieatechno.com
 
 ---
 
@@ -90,5 +90,5 @@ If you think I deserve a little pick-me-up, why not treat me to a cup of coffee?
   <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
   <a href="YOUR_LINKEDIN_LINK"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" /></a>
   <a href="YOUR_TWITTER_LINK"><img src="https://img.shields.io/badge/-Twitter-1DA1F2?style=flat-square&logo=twitter&logoColor=white" /></a>
-  <a href="YOUR_WEBSITE"><img src="https://img.shields.io/badge/-Website-000000?style=flat-square&logo=google-chrome&logoColor=white" /></a>
+  <a href="pieatechno.com"><img src="https://img.shields.io/badge/-Website-000000?style=flat-square&logo=google-chrome&logoColor=white" /></a>
 </p>
